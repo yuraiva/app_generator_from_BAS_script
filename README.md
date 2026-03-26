@@ -96,6 +96,41 @@ python greeting_app.py
 | Boolean ops | `AND`, `OR`, `NOT`, `TRUE`, `FALSE` |
 | Comparison | `=`, `<>` (not equal), `<`, `>`, `MOD` |
 
+## BAS (Browser Automation Studio) project support
+
+The generator also supports BAS project XML files (`<BrowserAutomationStudioProject>`).
+It auto-detects the format and generates a Python project directory with:
+
+- `resources.py` -- Settings dataclass from the ModelList
+- `settings_gui.py` -- tkinter GUI for configuring all resources
+- `task.py` -- Task class with function stubs extracted from the BAS script
+- `main.py` -- entry point (GUI then task)
+
+```bash
+# Generate from a BAS project XML
+python -m xml_app_generator BAS_scripts/ebay_get_cards_data.xml -o ebay_project/
+
+# Run the generated project
+python ebay_project/main.py
+```
+
+The generated `task.py` includes:
+- All function names extracted from the BAS script
+- Resource references documented as comments
+- High-level execution flow (section names)
+- Stub methods with `NotImplementedError` for each BAS function to implement
+
+### Supported BAS ModelList types
+
+| Type | Generated widget |
+|------|-----------------|
+| `FixedString` | Text entry |
+| `FixedInteger` | Spinbox with min/max |
+| `Checkbox` | Checkbutton |
+| `Select` | Combobox dropdown |
+| `LinesFromFile` | Text entry + file browse button |
+| `FilesFromDirectory` | Text entry + directory browse button |
+
 ## Development
 
 ```bash
@@ -108,8 +143,10 @@ pytest tests/ -v
 
 ## Examples
 
-See the `examples/` directory for complete XML specifications:
+See the `examples/` directory for custom XML specifications:
 
 - `greeting.xml` -- personalised greeting generator
 - `calculator.xml` -- basic arithmetic calculator
 - `todo_list.xml` -- minimal to-do list
+
+See `BAS_scripts/` for real BAS project XML files that can be converted.
