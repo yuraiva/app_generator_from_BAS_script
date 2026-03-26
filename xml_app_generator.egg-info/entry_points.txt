@@ -1,0 +1,2 @@
+[console_scripts]
+xml-app-gen = xml_app_generator.__main__:main
