@@ -1,0 +1,28 @@
+Удачно(5)
+Сообщения:
+       4 - Просмотрено заданное число страниц
+       1 - Следующая страница отсутствует
+
+Неудач(9)
+Сообщения:
+       7 - [116823332] Не удалось дождаться элемента  >CSS> #srp-ipp-label-text, .srp-answer__title
+       1 - [860063705] Не удалось дождаться элемента  >XPATH> //h1[@class="srp-controls__count-heading"]
+       1 - [657334220] Таймаут во время выполнения script2 for[documentRoot]
+
+Неудач и восстановлено(17)
+Сообщения:
+       3 - Не удалось загрузить страницу https://www.ebay.com/sch/i.html?_nkw=Head+Bolt&_sop=12&_pgn=2 : net::ERR_TIMED_OUT
+       3 - Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_sop=12&_nkw=Apple+iPad+Pro&_sacat=0&_stpos=50005&_fcid=1
+       2 - Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_sop=12&_nkw=Head+Bolt&_sacat=0&_stpos=50005&_fcid=1
+       2 - Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_nkw=Head+Bolt&_sop=12
+       2 - Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_sop=12&_nkw=Hunting+Knife&_sacat=0&_stpos=50005&_fcid=1
+       1 - Не удалось дождаться элемента  >CSS> [aria-label="Close verify zip code Tourtip"], button[aria-label="Close tooltip"], button[aria-label="Close update zip code Tourtip"]
+       1 - Не удалось загрузить страницу https://www.ebay.com/sch/i.html?_sop=12&_nkw=Apple+iPad+Pro&_sacat=0&_stpos=50005&_fcid=1&_pgn=2 : net::ERR_TIMED_OUT
+       1 - Не удалось загрузить страницу https://www.ebay.com/sch/i.html?_sop=12&_nkw=Robot+Vacuum+Cleaner&_sacat=0&_stpos=50005&_fcid=1 : net::ERR_TIMED_OUT
+       1 - Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_sop=12&_nkw=FOSSIL+BROX+MULTIFUNCTION&_sacat=0&_stpos=50005&_fcid=1
+       1 - Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_nkw=JDM+LOW+CAMBER+TYPE&_sop=12
+
+
+Время работы : 22:19
+
+Последнее сообщение : Прервано Пользователем

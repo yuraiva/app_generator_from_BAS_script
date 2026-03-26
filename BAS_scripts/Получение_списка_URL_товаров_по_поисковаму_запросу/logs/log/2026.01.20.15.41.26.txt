@@ -1,0 +1,13 @@
+~~CUSTOM~LOG~~[.][black][628084163] [15:53:38] Поток №1 : Устанолено: поиск по: Lexar Industrial
+~~CUSTOM~LOG~~[.][black][736830283] [15:53:38] Поток №1 : Количество загружаемых страниц 2
+~~CUSTOM~LOG~~[.][black][23067068] [15:53:38] Поток №1 : Сортировка: Best match
+~~CUSTOM~LOG~~[~][gray][588373202] [15:54:16] Поток №1 : Ожидаю элемент  >CSS> #mainContent div.srp-controls__row-2 button .s-zipcode-entry__label
+~~CUSTOM~LOG~~[-][red][588373202] [15:54:41] Поток №1 : Прервано Пользователем
+~~CUSTOM~LOG~~[.][black][656378210] [16:03:17] Поток №1 : Устанавливаю сортировку и количество результатов поиска на странице
+~~CUSTOM~LOG~~[.][black][458158381] [16:03:45] Поток №1 : Загружаю страницу https://www.ebay.com/sch/i.html?_nkw=Lexar+Industrial&_sacat=0&_from=R40&_trksid=m570.l1313&_pgn=1
+~~CUSTOM~LOG~~[.][black][458158381] [16:08:59] Поток №1 : Загружаю страницу https://www.ebay.com/sch/i.html?_nkw=Lexar+Industrial&_sacat=0&_from=R40&_trksid=m570.l1313&_pgn=2
+~~CUSTOM~LOG~~[.][black][649243997] [16:13:15] Поток №1 : Загружено странмц 2, карточек товаров 480
+~~CUSTOM~LOG~~[.][black][458158381] [16:13:37] Поток №1 : Загружаю страницу https://www.ebay.com/sch/i.html?_nkw=Lexar+Industrial&_sacat=0&_from=R40&_trksid=m570.l1313&_pgn=1
+~~CUSTOM~LOG~~[-][red][323872135] [16:14:28] Поток №1 : Прервано Пользователем
+~~CUSTOM~LOG~~[+][green][16:14:38] Поток №1 : Поток выполнен успешно с сообщением "Ok"
+~~CUSTOM~LOG~~[+][black][16:14:38] Скрипт завершен корректно

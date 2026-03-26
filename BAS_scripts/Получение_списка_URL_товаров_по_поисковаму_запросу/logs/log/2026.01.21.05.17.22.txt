@@ -1,0 +1,8 @@
+~~CUSTOM~LOG~~[.][black][628084163] [05:17:42] Поток №1 : Устанолено: поиск по: Lexar Industrial
+~~CUSTOM~LOG~~[.][black][736830283] [05:17:42] Поток №1 : Количество загружаемых страниц 2
+~~CUSTOM~LOG~~[.][black][23067068] [05:17:42] Поток №1 : Сортировка: Best match
+~~CUSTOM~LOG~~[-][red][202342471] [05:18:44] Поток №1 : Таймаут во время выполнения LoadPage https://www.ebay.com/
+~~CUSTOM~LOG~~[~][gray][860063705] [05:20:17] Поток №1 : Ожидаю элемент  >XPATH> //h1[@class="srp-controls__count-heading"]
+~~CUSTOM~LOG~~[-][red][601389771] [05:20:27] Поток №1 : ReferenceError: Can't find variable: VAR_STEP во время выполнения действия 601389771
+~~CUSTOM~LOG~~[+][green][05:20:54] Поток №1 : Поток выполнен успешно с сообщением "Ok"
+~~CUSTOM~LOG~~[+][black][05:20:54] Скрипт завершен корректно

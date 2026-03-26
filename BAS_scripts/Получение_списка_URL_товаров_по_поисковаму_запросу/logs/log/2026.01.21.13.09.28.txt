@@ -1,0 +1,58 @@
+~~CUSTOM~LOG~~[~][gray]Скрипт запущен в 2 потоков и будет остановлен после 1000000 успешных выполнений или 1000000 неудачных выполнений или после использования всех ресурсов.
+~~CUSTOM~LOG~~[~][gray]Вы можете изменить эти параметры в режиме записи.
+~~CUSTOM~LOG~~[~][gray]
+~~CUSTOM~LOG~~[.][black][295856668] [13:09:29] Поток №1 : Устанолено: поиск по списку ссылок из файла: D:/Projects/BAS/ebay_screper/Получение_списка_URL_товаров_по_поисковаму_запросу/links – копія.txt
+~~CUSTOM~LOG~~[.][black][187555070] [13:09:29] Поток №1 : Количество потоков 2
+~~CUSTOM~LOG~~[.][black][736830283] [13:09:29] Поток №1 : Количество загружаемых страниц 2
+~~CUSTOM~LOG~~[.][black][23067068] [13:09:29] Поток №1 : Сортировка: Best match
+~~CUSTOM~LOG~~[.][black][652833168] [13:09:46] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_nkw=JDM+LOW+CAMBER+TYPE&_sop=12
+~~CUSTOM~LOG~~[.][black][652833168] [13:09:46] Поток №2 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_nkw=Head+Bolt&_sop=12
+~~CUSTOM~LOG~~[.][black][656378210] [13:10:06] Поток №1 : Устанавливаю сортировку и количество результатов поиска на странице
+~~CUSTOM~LOG~~[~][gray][588373202] [13:10:13] Поток №2 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
+~~CUSTOM~LOG~~[.][black][458158381] [13:10:43] Поток №1 : Получаю карточки со страницы https://www.ebay.com/sch/i.html?_nkw=JDM+LOW+CAMBER+TYPE&_sop=12&_pgn=1
+~~CUSTOM~LOG~~[-][red][588373202] [13:11:12] Поток №2 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label"
+~~CUSTOM~LOG~~[.][black][652833168] [13:11:27] Поток №2 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=Head+Bolt&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[~][gray][116823332] [13:11:45] Поток №1 : Ожидаю элемент  >CSS> #srp-ipp-label-text
+~~CUSTOM~LOG~~[~][gray][588373202] [13:11:49] Поток №2 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
+~~CUSTOM~LOG~~[-][red][116823332] [13:12:44] Поток №1 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> #srp-ipp-label-text"
+~~CUSTOM~LOG~~[-][red][588373202] [13:12:48] Поток №2 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label"
+~~CUSTOM~LOG~~[.][black][652833168] [13:12:58] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=Hunting+Knife&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][652833168] [13:13:02] Поток №2 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=Apple+iPad+Pro&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][656378210] [13:13:20] Поток №1 : Устанавливаю сортировку и количество результатов поиска на странице
+~~CUSTOM~LOG~~[~][gray][588373202] [13:13:28] Поток №2 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
+~~CUSTOM~LOG~~[.][black][458158381] [13:14:01] Поток №1 : Получаю карточки со страницы https://www.ebay.com/sch/i.html?_sop=12&_nkw=Hunting+Knife&_sacat=0&_stpos=50005&_fcid=1&_pgn=1
+~~CUSTOM~LOG~~[~][gray][116823332] [13:14:24] Поток №1 : Ожидаю элемент  >CSS> #srp-ipp-label-text
+~~CUSTOM~LOG~~[-][red][588373202] [13:14:27] Поток №2 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label"
+~~CUSTOM~LOG~~[.][black][652833168] [13:14:37] Поток №2 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=FOSSIL+BROX+MULTIFUNCTION&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][385162199] [13:14:37] Поток №2 : Произошла ошибка : Не удалось загрузить страницу https://www.ebay.com/sch/i.html?_sop=12&_nkw=FOSSIL+BROX+MULTIFUNCTION&_sacat=0&_stpos=50005&_fcid=1 : net::ERR_NAME_NOT_RESOLVED
+~~CUSTOM~LOG~~[~][gray][860063705] [13:14:46] Поток №2 : Ожидаю элемент  >XPATH> //h1[@class="srp-controls__count-heading"]
+~~CUSTOM~LOG~~[-][red][116823332] [13:15:23] Поток №1 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> #srp-ipp-label-text"
+~~CUSTOM~LOG~~[.][black][652833168] [13:15:33] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=Robot+Vacuum+Cleaner&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][385162199] [13:15:33] Поток №1 : Произошла ошибка : Не удалось загрузить страницу https://www.ebay.com/sch/i.html?_sop=12&_nkw=Robot+Vacuum+Cleaner&_sacat=0&_stpos=50005&_fcid=1 : net::ERR_NAME_NOT_RESOLVED
+~~CUSTOM~LOG~~[~][gray][860063705] [13:15:42] Поток №1 : Ожидаю элемент  >XPATH> //h1[@class="srp-controls__count-heading"]
+~~CUSTOM~LOG~~[-][red][860063705] [13:15:45] Поток №2 : Поток завершился с сообщением "Не удалось дождаться элемента  >XPATH> //h1[@class="srp-controls__count-heading"]"
+~~CUSTOM~LOG~~[.][black][652833168] [13:15:55] Поток №2 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_nkw=JDM+LOW+CAMBER+TYPE&_sop=12
+~~CUSTOM~LOG~~[-][red][860063705] [13:16:41] Поток №1 : Поток завершился с сообщением "Не удалось дождаться элемента  >XPATH> //h1[@class="srp-controls__count-heading"]"
+~~CUSTOM~LOG~~[.][black][652833168] [13:16:51] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_nkw=Head+Bolt&_sop=12
+~~CUSTOM~LOG~~[.][black][385162199] [13:16:55] Поток №2 : Произошла ошибка : Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_nkw=JDM+LOW+CAMBER+TYPE&_sop=12
+~~CUSTOM~LOG~~[~][gray][588373202] [13:17:07] Поток №2 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
+~~CUSTOM~LOG~~[.][black][385162199] [13:17:51] Поток №1 : Произошла ошибка : Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_nkw=Head+Bolt&_sop=12
+~~CUSTOM~LOG~~[.][black][656378210] [13:17:57] Поток №1 : Устанавливаю сортировку и количество результатов поиска на странице
+~~CUSTOM~LOG~~[-][red][588373202] [13:18:06] Поток №2 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label"
+~~CUSTOM~LOG~~[.][black][652833168] [13:18:19] Поток №2 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=Head+Bolt&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[~][gray][906527636] [13:18:24] Поток №1 : Ожидаю элемент  >XPATH> //button[contains(@aria-label,"Listing options selector.")]
+~~CUSTOM~LOG~~[~][gray][588373202] [13:19:11] Поток №2 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
+~~CUSTOM~LOG~~[-][red][906527636] [13:19:17] Поток №1 : Поток завершился с сообщением "Не удалось дождаться элемента  >XPATH> //button[contains(@aria-label,"Listing options selector.")]"
+~~CUSTOM~LOG~~[.][black][652833168] [13:19:29] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=Hunting+Knife&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[-][red][588373202] [13:20:11] Поток №2 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label"
+~~CUSTOM~LOG~~[.][black][652833168] [13:20:22] Поток №2 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=Apple+iPad+Pro&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][385162199] [13:20:29] Поток №1 : Произошла ошибка : Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_sop=12&_nkw=Hunting+Knife&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][656378210] [13:20:35] Поток №1 : Устанавливаю сортировку и количество результатов поиска на странице
+~~CUSTOM~LOG~~[~][gray][906527636] [13:21:03] Поток №1 : Ожидаю элемент  >XPATH> //button[contains(@aria-label,"Listing options selector.")]
+~~CUSTOM~LOG~~[~][gray][588373202] [13:21:12] Поток №2 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
+~~CUSTOM~LOG~~[-][red][906527636] [13:21:57] Поток №1 : Поток завершился с сообщением "Не удалось дождаться элемента  >XPATH> //button[contains(@aria-label,"Listing options selector.")]"
+~~CUSTOM~LOG~~[.][black][652833168] [13:22:08] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=FOSSIL+BROX+MULTIFUNCTION&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[-][red][588373202] [13:22:12] Поток №2 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label"
+~~CUSTOM~LOG~~[+][green][13:22:16] Поток №1 : Поток выполнен успешно с сообщением "Ok"
+~~CUSTOM~LOG~~[+][green][13:22:16] Поток №2 : Поток выполнен успешно с сообщением "Ok"
+~~CUSTOM~LOG~~[+][black][13:22:16] Скрипт завершен корректно
