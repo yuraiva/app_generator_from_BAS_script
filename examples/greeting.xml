@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Application name="GreetingApp" version="1.0">
+  <Meta>
+    <Title>Greeting Generator</Title>
+    <Description>A simple app that generates a personalised greeting based on name and age.</Description>
+  </Meta>
+
+  <Data>
+    <Input  name="username" type="string"  required="true" description="User name" />
+    <Input  name="age"      type="integer" required="true" description="User age" min="0" max="150" />
+    <Output name="greeting" type="string"  description="Generated greeting message" />
+  </Data>
+
+  <UI>
+    <Window title="Greeting Generator" width="450" height="300">
+      <Section name="User Info">
+        <Label text="Enter your name:" />
+        <TextInput bind="username" placeholder="Your name" />
+        <Label text="Enter your age:" />
+        <NumberInput bind="age" min="0" max="150" default="25" />
+        <Button text="Generate Greeting" action="generate_greeting" />
+        <TextOutput bind="greeting" />
+      </Section>
+    </Window>
+  </UI>
+
+  <Logic>
+    <Function name="generate_greeting">
+      <Pseudocode>
+        SET name TO input("username")
+        SET age TO input("age")
+        SET age TO int(age)
+        IF age &lt; 18 THEN
+          SET greeting TO "Hello, young " + name + "!"
+        ELSE IF age &gt; 65 THEN
+          SET greeting TO "Hello, dear " + name + "! Respect!"
+        ELSE
+          SET greeting TO "Hello, " + name + "! You are " + str(age) + " years old."
+        END IF
+        output("greeting", greeting)
+      </Pseudocode>
+    </Function>
+  </Logic>
+</Application>

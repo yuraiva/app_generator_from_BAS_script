@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Application name="TodoApp" version="1.0">
+  <Meta>
+    <Title>Todo List</Title>
+    <Description>A minimal to-do list with text input and a counter.</Description>
+  </Meta>
+
+  <Data>
+    <Input  name="new_item"   type="string"  required="false" description="New todo item text" />
+    <Output name="item_count" type="string"  description="Current number of items" />
+  </Data>
+
+  <UI>
+    <Window title="Todo List" width="400" height="300">
+      <Section name="Add Item">
+        <Label text="New item:" />
+        <TextInput bind="new_item" placeholder="What needs to be done?" />
+        <Button text="Add" action="add_item" />
+      </Section>
+      <Section name="Status">
+        <Label text="Total items:" />
+        <TextOutput bind="item_count" />
+      </Section>
+    </Window>
+  </UI>
+
+  <Logic>
+    <Function name="add_item">
+      <Pseudocode>
+        SET text TO input("new_item")
+        IF text = "" THEN
+          RETURN
+        END IF
+        PRINT "Added: " + text
+        output("new_item", "")
+      </Pseudocode>
+    </Function>
+  </Logic>
+</Application>
