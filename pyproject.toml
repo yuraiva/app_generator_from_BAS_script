@@ -3,8 +3,8 @@ name = "xml-app-generator"
 version = "0.1.0"
 description = "Generate runnable Python applications from XML specifications containing pseudocode, I/O data descriptions, and UI element definitions."
 readme = "README.md"
-requires-python = ">=3.10"
-license = { text = "MIT" }
+requires-python = ">=3.9"
+license = "MIT"
 
 dependencies = []
 
@@ -13,6 +13,9 @@ dev = ["pytest>=7.0"]
 
 [project.scripts]
 xml-app-gen = "xml_app_generator.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["xml_app_generator*"]
 
 [build-system]
 requires = ["setuptools>=68.0"]
