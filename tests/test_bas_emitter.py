@@ -9,7 +9,7 @@ from xml_app_generator.bas_parser import parse_bas_xml
 from xml_app_generator.bas_emitter import emit_bas_project
 
 
-MINIMAL_BAS = """\
+MINIMAL_BAS = """
 <?xml version="1.0" encoding="UTF-8"?>
 <BrowserAutomationStudioProject>
   <Script><![CDATA[

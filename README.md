@@ -103,7 +103,7 @@ It auto-detects the format and generates a Python project directory with:
 
 - `resources.py` -- Settings dataclass from the ModelList
 - `settings_gui.py` -- tkinter GUI for configuring all resources
-- `task.py` -- Task class with function stubs extracted from the BAS script
+- `task.py` -- Task class with function stubs extracted from the BAS script (requires manual implementation of BAS logic)
 - `main.py` -- entry point (GUI then task)
 
 ```bash
