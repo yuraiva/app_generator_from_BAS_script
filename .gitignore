@@ -5,10 +5,9 @@ dist/
 build/
 .pytest_cache/
 .venv/
-/Den1/
+**/Den1/
 *.png
 *.jpg
 *.jpeg
 *.log
 *.csv
-/logs/
