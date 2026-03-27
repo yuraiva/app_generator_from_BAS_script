@@ -1,6 +1,0 @@
-~~CUSTOM~LOG~~[-][red][941115576] [15:53:12] Поток №1 : ReferenceError: Can't find variable: VAR_PROJECT_DIRECTORY во время выполнения действия 941115576
-~~CUSTOM~LOG~~[.][black][652833168] [15:58:20] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_nkw=JDM+LOW+CAMBER+TYPE&_sop=12
-~~CUSTOM~LOG~~[~][gray][588373202] [15:58:59] Поток №1 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
-~~CUSTOM~LOG~~[-][red][588373202] [15:59:57] Поток №1 : Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label
-~~CUSTOM~LOG~~[+][green][16:07:04] Поток №1 : Поток выполнен успешно с сообщением "Ok"
-~~CUSTOM~LOG~~[+][black][16:07:04] Скрипт завершен корректно

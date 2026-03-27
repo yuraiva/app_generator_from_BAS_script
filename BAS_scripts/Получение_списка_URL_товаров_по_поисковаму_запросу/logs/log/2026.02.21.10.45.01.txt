@@ -1,4 +1,0 @@
-~~CUSTOM~LOG~~[-][red][560361411] [10:49:23] Поток №1 : Таймаут во время выполнения LoadPage https://www.olx.ua/uk/hobbi-otdyh-i-sport/antikvariat-kollektsii/kharkov/?currency=UAH
-~~CUSTOM~LOG~~[-][red][737592802] [10:51:39] Поток №1 : Прервано Пользователем
-~~CUSTOM~LOG~~[+][green][10:55:22] Поток №1 : Поток выполнен успешно с сообщением "Ok"
-~~CUSTOM~LOG~~[+][black][10:55:22] Скрипт завершен корректно

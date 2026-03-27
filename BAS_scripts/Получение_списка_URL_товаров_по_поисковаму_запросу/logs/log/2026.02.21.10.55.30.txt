@@ -1,3 +1,0 @@
-~~CUSTOM~LOG~~[-][red][391216523] [10:58:12] Поток №1 : Can't resolve query //div[@data-testid="ad_title"]/h4
-~~CUSTOM~LOG~~[+][green][14:31:41] Поток №1 : Поток выполнен успешно с сообщением "Ok"
-~~CUSTOM~LOG~~[+][black][14:31:41] Скрипт завершен корректно

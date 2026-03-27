@@ -1,9 +1,0 @@
-~~CUSTOM~LOG~~[.][black][628084163] [06:35:58] Поток №1 : Устанолено: поиск по: Lexar Industrial
-~~CUSTOM~LOG~~[.][black][736830283] [06:35:59] Поток №1 : Количество загружаемых страниц 2
-~~CUSTOM~LOG~~[.][black][23067068] [06:35:59] Поток №1 : Сортировка: Best match
-~~CUSTOM~LOG~~[~][gray][860063705] [06:36:52] Поток №1 : Ожидаю элемент  >XPATH> //h1[@class="srp-controls__count-heading"]
-~~CUSTOM~LOG~~[.][black][656378210] [06:37:01] Поток №1 : Устанавливаю сортировку и количество результатов поиска на странице
-~~CUSTOM~LOG~~[~][gray][906527636] [06:37:24] Поток №1 : Ожидаю элемент  >XPATH> //button[contains(@aria-label,"Listing options selector.")]
-~~CUSTOM~LOG~~[-][red][906527636] [06:38:17] Поток №1 : Не удалось дождаться элемента  >XPATH> //button[contains(@aria-label,"Listing options selector.")]
-~~CUSTOM~LOG~~[+][green][06:41:08] Поток №1 : Поток выполнен успешно с сообщением "Ok"
-~~CUSTOM~LOG~~[+][black][06:41:08] Скрипт завершен корректно

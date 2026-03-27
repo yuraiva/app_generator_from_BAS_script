@@ -1,7 +1,0 @@
-~~CUSTOM~LOG~~[-][red][768597672] [07:11:39] Поток №1 : ReferenceError: Can't find variable: VAR_URL во время выполнения действия 768597672
-~~CUSTOM~LOG~~[-][red][115853083] [07:12:45] Поток №1 : ReferenceError: Can't find variable: VAR_URL во время выполнения действия 115853083
-~~CUSTOM~LOG~~[.][black][831534957] [07:42:16] Поток №1 : Просмотрено заданное число страниц
-~~CUSTOM~LOG~~[.][black][893050379] [07:42:47] Поток №1 : Следующая страница отсутствует
-~~CUSTOM~LOG~~[-][red][701057244] [07:48:35] Поток №1 : ReferenceError: Can't find variable: VAR_RESULTS_FILE_NAME во время выполнения действия 701057244
-~~CUSTOM~LOG~~[+][green][07:51:04] Поток №1 : Поток выполнен успешно с сообщением "Ok"
-~~CUSTOM~LOG~~[+][black][07:51:04] Скрипт завершен корректно
