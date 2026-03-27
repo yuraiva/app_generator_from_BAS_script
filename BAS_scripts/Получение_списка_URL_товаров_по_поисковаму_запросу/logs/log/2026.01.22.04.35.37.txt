@@ -1,0 +1,11 @@
+~~CUSTOM~LOG~~[-][red][832425461] [04:53:25] Поток №1 : ReferenceError: Can't find variable: VAR_ITEMS_LIST во время выполнения действия 832425461
+~~CUSTOM~LOG~~[.][black][941639774] [05:16:27] Поток №1 : Ожидаю загрузку первой страницы результатов поиска
+~~CUSTOM~LOG~~[-][red][580779079] [05:21:54] Поток №1 : ReferenceError: Can't find variable: VAR_CURRENT_URL во время выполнения действия 580779079
+~~CUSTOM~LOG~~[-][red][663790678] [05:24:28] Поток №1 : ReferenceError: Can't find variable: VAR_CURRENT_URL во время выполнения действия 663790678
+~~CUSTOM~LOG~~[-][red][507699997] [05:32:16] Поток №1 : ReferenceError: Can't find variable: VAR_THREAD_INDEX во время выполнения действия 507699997
+~~CUSTOM~LOG~~[.][black][563164705] [05:36:08] Поток №1 : Папка результатов FF
+~~CUSTOM~LOG~~[-][red][743532136] [05:48:12] Поток №1 : ReferenceError: Can't find variable: VAR_THREAD_INDEX во время выполнения действия 743532136
+~~CUSTOM~LOG~~[-][red][743532136] [05:48:33] Поток №1 : ReferenceError: Can't find variable: VAR_THREAD_INDEX во время выполнения действия 743532136
+~~CUSTOM~LOG~~[-][red][803819438] [06:27:20] Поток №1 : ReferenceError: Can't find variable: VAR_FILE_CONTENT во время выполнения действия 803819438
+~~CUSTOM~LOG~~[+][green][06:31:10] Поток №1 : Поток выполнен успешно с сообщением "Ok"
+~~CUSTOM~LOG~~[+][black][06:31:10] Скрипт завершен корректно

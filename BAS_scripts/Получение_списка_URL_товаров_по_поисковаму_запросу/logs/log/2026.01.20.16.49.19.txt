@@ -1,0 +1,51 @@
+~~CUSTOM~LOG~~[~][gray]Скрипт запущен в 1 потоков и будет остановлен после 1000000 успешных выполнений или 1000000 неудачных выполнений или после использования всех ресурсов.
+~~CUSTOM~LOG~~[~][gray]Вы можете изменить эти параметры в режиме записи.
+~~CUSTOM~LOG~~[~][gray]
+~~CUSTOM~LOG~~[.][black][628084163] [16:49:20] Поток №1 : Устанолено: поиск по: Lexar Industrial
+~~CUSTOM~LOG~~[.][black][736830283] [16:49:20] Поток №1 : Количество загружаемых страниц 2
+~~CUSTOM~LOG~~[.][black][23067068] [16:49:20] Поток №1 : Сортировка: Best match
+~~CUSTOM~LOG~~[-][red][202342471] [16:49:30] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [16:49:41] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [16:50:41] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_TIMED_OUT"
+~~CUSTOM~LOG~~[-][red][202342471] [16:51:46] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_TIMED_OUT"
+~~CUSTOM~LOG~~[-][red][202342471] [16:52:48] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_CONNECTION_TIMED_OUT"
+~~CUSTOM~LOG~~[-][red][202342471] [16:53:11] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [16:53:20] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [16:53:30] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [16:54:03] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [16:54:53] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [16:56:03] Поток №1 : Поток завершился с сообщением "Таймаут во время выполнения LoadPage https://www.ebay.com/"
+~~CUSTOM~LOG~~[-][red][202342471] [16:56:36] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[~][gray][860063705] [16:57:56] Поток №1 : Ожидаю элемент  >XPATH> //h1[@class="srp-controls__count-heading"]
+~~CUSTOM~LOG~~[-][red][860063705] [16:58:54] Поток №1 : Поток завершился с сообщением "Не удалось дождаться элемента  >XPATH> //h1[@class="srp-controls__count-heading"]"
+~~CUSTOM~LOG~~[-][red][202342471] [16:59:09] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][775788189] [01:29:41] Поток №1 : Поток завершился с сообщением "Таймаут во время выполнения RestoreCookies"
+~~CUSTOM~LOG~~[-][red][202342471] [01:30:01] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:30:12] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:30:23] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:30:35] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:30:45] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:30:55] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:31:05] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:31:15] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:31:26] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:31:38] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:31:55] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:32:06] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:32:16] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:32:27] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[-][red][202342471] [01:32:37] Поток №1 : Поток завершился с сообщением "Не удалось загрузить страницу https://www.ebay.com/ : net::ERR_NAME_NOT_RESOLVED"
+~~CUSTOM~LOG~~[.][black][656378210] [01:33:22] Поток №1 : Устанавливаю сортировку и количество результатов поиска на странице
+~~CUSTOM~LOG~~[.][black][458158381] [01:33:40] Поток №1 : Загружаю страницу https://www.ebay.com/sch/i.html?_nkw=Lexar+Industrial&_sacat=0&_from=R40&_trksid=p4432023.m570.l1313&_pgn=1
+~~CUSTOM~LOG~~[.][black][458158381] [01:33:59] Поток №1 : Загружаю страницу https://www.ebay.com/sch/i.html?_nkw=Lexar+Industrial&_sacat=0&_from=R40&_trksid=p4432023.m570.l1313&_pgn=2
+~~CUSTOM~LOG~~[.][black][649243997] [01:34:16] Поток №1 : Загружено странмц 2, карточек товаров 480
+~~CUSTOM~LOG~~[.][black][458158381] [01:34:31] Поток №1 : Загружаю страницу https://www.ebay.com/sch/i.html?_nkw=Lexar+Industrial&_sacat=0&_from=R40&_trksid=p4432023.m570.l1313&_pgn=1
+~~CUSTOM~LOG~~[.][black][458158381] [01:34:57] Поток №1 : Загружаю страницу https://www.ebay.com/sch/i.html?_nkw=Lexar+Industrial&_sacat=0&_from=R40&_trksid=p4432023.m570.l1313&_pgn=2
+~~CUSTOM~LOG~~[.][black][649243997] [01:35:11] Поток №1 : Загружено странмц 2, карточек товаров 480
+~~CUSTOM~LOG~~[.][black][458158381] [01:35:46] Поток №1 : Загружаю страницу https://www.ebay.com/sch/i.html?_nkw=Lexar+Industrial&_sacat=0&_from=R40&_trksid=p4432023.m570.l1313&_pgn=1
+~~CUSTOM~LOG~~[-][red][901583744] [01:36:00] Поток №1 : Поток завершился с сообщением "Изменилась схема json данных страницы. Нет возможности разбора данных результатов поиска"
+~~CUSTOM~LOG~~[~][gray][860063705] [01:37:19] Поток №1 : Ожидаю элемент  >XPATH> //h1[@class="srp-controls__count-heading"]
+~~CUSTOM~LOG~~[.][black][656378210] [01:37:32] Поток №1 : Устанавливаю сортировку и количество результатов поиска на странице
+~~CUSTOM~LOG~~[~][gray][981515390] [01:37:53] Поток №1 : Ожидаю элемент  >XPATH> //h2[text()="Customize your search"]
+~~CUSTOM~LOG~~[+][green][01:37:58] Поток №1 : Поток выполнен успешно с сообщением "Ok"
+~~CUSTOM~LOG~~[+][black][01:37:58] Скрипт завершен корректно

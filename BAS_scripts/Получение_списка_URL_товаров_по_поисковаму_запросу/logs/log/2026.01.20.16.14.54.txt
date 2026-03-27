@@ -1,0 +1,37 @@
+~~CUSTOM~LOG~~[~][gray]Скрипт запущен в 3 потоков и будет остановлен после 1000000 успешных выполнений или 1000000 неудачных выполнений или после использования всех ресурсов.
+~~CUSTOM~LOG~~[~][gray]Вы можете изменить эти параметры в режиме записи.
+~~CUSTOM~LOG~~[~][gray]
+~~CUSTOM~LOG~~[.][black][628084163] [16:14:54] Поток №1 : Устанолено: поиск по: Lexar Industrial
+~~CUSTOM~LOG~~[.][black][736830283] [16:14:54] Поток №1 : Количество загружаемых страниц 2
+~~CUSTOM~LOG~~[.][black][23067068] [16:14:54] Поток №1 : Сортировка: Best match
+~~CUSTOM~LOG~~[~][gray][860063705] [16:15:50] Поток №2 : Ожидаю элемент  >XPATH> //h1[@class="srp-controls__count-heading"]
+~~CUSTOM~LOG~~[~][gray][860063705] [16:15:52] Поток №1 : Ожидаю элемент  >XPATH> //h1[@class="srp-controls__count-heading"]
+~~CUSTOM~LOG~~[~][gray][588373202] [16:15:54] Поток №3 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
+~~CUSTOM~LOG~~[.][black][656378210] [16:16:10] Поток №1 : Устанавливаю сортировку и количество результатов поиска на странице
+~~CUSTOM~LOG~~[~][gray][588373202] [16:16:10] Поток №2 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
+~~CUSTOM~LOG~~[~][gray][726514230] [16:16:19] Поток №1 : Ожидаю элемент  >XPATH> //button[contains(@aria-label,"Listing options selector.")]
+~~CUSTOM~LOG~~[-][red][588373202] [16:16:54] Поток №3 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label"
+~~CUSTOM~LOG~~[-][red][588373202] [16:17:11] Поток №2 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label"
+~~CUSTOM~LOG~~[-][red][726514230] [16:17:18] Поток №1 : Поток завершился с сообщением "Не удалось дождаться элемента  >XPATH> //button[contains(@aria-label,"Listing options selector.")]"
+~~CUSTOM~LOG~~[~][gray][588373202] [16:17:46] Поток №3 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
+~~CUSTOM~LOG~~[~][gray][860063705] [16:18:19] Поток №1 : Ожидаю элемент  >XPATH> //h1[@class="srp-controls__count-heading"]
+~~CUSTOM~LOG~~[~][gray][588373202] [16:18:21] Поток №2 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
+~~CUSTOM~LOG~~[.][black][656378210] [16:18:39] Поток №1 : Устанавливаю сортировку и количество результатов поиска на странице
+~~CUSTOM~LOG~~[-][red][588373202] [16:18:45] Поток №3 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label"
+~~CUSTOM~LOG~~[~][gray][726514230] [16:18:47] Поток №1 : Ожидаю элемент  >XPATH> //button[contains(@aria-label,"Listing options selector.")]
+~~CUSTOM~LOG~~[-][red][588373202] [16:19:21] Поток №2 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label"
+~~CUSTOM~LOG~~[-][red][726514230] [16:19:46] Поток №1 : Поток завершился с сообщением "Не удалось дождаться элемента  >XPATH> //button[contains(@aria-label,"Listing options selector.")]"
+~~CUSTOM~LOG~~[~][gray][588373202] [16:20:02] Поток №3 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
+~~CUSTOM~LOG~~[~][gray][588373202] [16:20:58] Поток №2 : Ожидаю элемент  >CSS> .tourtip__host .s-zipcode-entry__label
+~~CUSTOM~LOG~~[-][red][588373202] [16:21:01] Поток №3 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label"
+~~CUSTOM~LOG~~[~][gray][860063705] [16:21:33] Поток №1 : Ожидаю элемент  >XPATH> //h1[@class="srp-controls__count-heading"]
+~~CUSTOM~LOG~~[.][black][656378210] [16:21:54] Поток №1 : Устанавливаю сортировку и количество результатов поиска на странице
+~~CUSTOM~LOG~~[-][red][588373202] [16:21:57] Поток №2 : Поток завершился с сообщением "Не удалось дождаться элемента  >CSS> .tourtip__host .s-zipcode-entry__label"
+~~CUSTOM~LOG~~[~][gray][726514230] [16:22:03] Поток №1 : Ожидаю элемент  >XPATH> //button[contains(@aria-label,"Listing options selector.")]
+~~CUSTOM~LOG~~[-][red][202342471] [16:22:14] Поток №3 : Поток завершился с сообщением "Таймаут во время выполнения LoadPage https://www.ebay.com/"
+~~CUSTOM~LOG~~[-][red][726514230] [16:23:02] Поток №1 : Поток завершился с сообщением "Не удалось дождаться элемента  >XPATH> //button[contains(@aria-label,"Listing options selector.")]"
+~~CUSTOM~LOG~~[-][red][202342471] [16:23:09] Поток №2 : Поток завершился с сообщением "Таймаут во время выполнения LoadPage https://www.ebay.com/"
+~~CUSTOM~LOG~~[+][green][16:23:24] Поток №1 : Поток выполнен успешно с сообщением "Ok"
+~~CUSTOM~LOG~~[+][green][16:23:24] Поток №2 : Поток выполнен успешно с сообщением "Ok"
+~~CUSTOM~LOG~~[+][green][16:23:24] Поток №3 : Поток выполнен успешно с сообщением "Ok"
+~~CUSTOM~LOG~~[+][black][16:23:24] Скрипт завершен корректно

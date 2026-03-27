@@ -1,0 +1,13 @@
+~~CUSTOM~LOG~~[.][black][728999411] [13:03:52] Поток №1 : Заданая папка изображений: D:/Projects/BAS/Photoroom/temp13jpg
+~~CUSTOM~LOG~~[.][black][66028771] [13:03:52] Поток №1 : Задано к обработке 7 файлов
+~~CUSTOM~LOG~~[.][black][453736179] [13:03:53] Поток №1 : Использую профиль D:/Projects/BAS/Photoroom/profiles/profile1
+~~CUSTOM~LOG~~[.][black][515450263] [13:04:28] Поток №1 : Задан режим: Изменить фон
+~~CUSTOM~LOG~~[.][black][287862827] [13:04:31] Поток №1 : Загружаю страницу create
+~~CUSTOM~LOG~~[.][black][274027446] [13:05:32] Поток №1 : Произошла ошибка : Таймаут во время выполнения LoadPage https://app.photoroom.com/create
+~~CUSTOM~LOG~~[.][black][274027446] [13:06:32] Поток №1 : Произошла ошибка : Таймаут во время выполнения LoadPage https://app.photoroom.com/create
+~~CUSTOM~LOG~~[.][black][274027446] [13:07:33] Поток №1 : Произошла ошибка : Таймаут во время выполнения LoadPage https://app.photoroom.com/create
+~~CUSTOM~LOG~~[.][black][274027446] [13:08:33] Поток №1 : Произошла ошибка : Таймаут во время выполнения LoadPage https://app.photoroom.com/create
+~~CUSTOM~LOG~~[.][black][274027446] [13:09:34] Поток №1 : Произошла ошибка : Таймаут во время выполнения LoadPage https://app.photoroom.com/create
+~~CUSTOM~LOG~~[.][black][274027446] [13:10:34] Поток №1 : Произошла ошибка : Таймаут во время выполнения LoadPage https://app.photoroom.com/create
+~~CUSTOM~LOG~~[+][green][13:10:36] Поток №1 : Поток выполнен успешно с сообщением "Ok"
+~~CUSTOM~LOG~~[+][black][13:10:36] Скрипт завершен корректно

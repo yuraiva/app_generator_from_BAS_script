@@ -1,0 +1,3 @@
+~~CUSTOM~LOG~~[-][red][459346725] [08:29:20] Поток №1 : ReferenceError: Can't find variable: VAR_FUNCTION_RESULT во время выполнения действия 459346725
+~~CUSTOM~LOG~~[+][green][08:35:21] Поток №1 : Поток выполнен успешно с сообщением "Ok"
+~~CUSTOM~LOG~~[+][black][08:35:21] Скрипт завершен корректно

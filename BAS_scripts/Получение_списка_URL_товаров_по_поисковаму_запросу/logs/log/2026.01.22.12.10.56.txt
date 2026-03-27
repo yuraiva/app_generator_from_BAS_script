@@ -1,0 +1,51 @@
+~~CUSTOM~LOG~~[.][black][295856668] [12:11:12] Поток №1 : Устанолено: поиск по списку ссылок из файла: D:/Projects/BAS/ebay_screper/Получение_списка_URL_товаров_по_поисковаму_запросу/links – копія.txt
+~~CUSTOM~LOG~~[.][black][187555070] [12:11:12] Поток №1 : Количество потоков 2
+~~CUSTOM~LOG~~[.][black][563164705] [12:11:12] Поток №1 : Папка результатов D:/Projects/BAS/ebay_screper/Получение_списка_URL_товаров_по_поисковаму_запросу/result
+~~CUSTOM~LOG~~[.][black][736830283] [12:11:12] Поток №1 : Количество загружаемых страниц 2
+~~CUSTOM~LOG~~[.][black][23067068] [12:11:12] Поток №1 : Сортировка: Best match
+~~CUSTOM~LOG~~[.][black][652833168] [12:11:14] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_nkw=JDM+LOW+CAMBER+TYPE&_sop=12
+~~CUSTOM~LOG~~[.][black][941639774] [12:11:45] Поток №1 : Ожидаю загрузку первой страницы результатов поиска
+~~CUSTOM~LOG~~[.][black][363568297] [12:11:52] Поток №1 : Устанавливаю доставку USA zip code 50005
+~~CUSTOM~LOG~~[.][black][656378210] [12:12:37] Поток №1 : Устанавливаю сортировку и количество результатов поиска на странице
+~~CUSTOM~LOG~~[.][black][458158381] [12:13:21] Поток №1 : Получаю карточки со страницы  https://www.ebay.com/sch/i.html?_nkw=JDM+LOW+CAMBER+TYPE&_sop=12
+~~CUSTOM~LOG~~[.][black][893050379] [12:15:02] Поток №1 : Следующая страница отсутствует
+~~CUSTOM~LOG~~[.][black][649243997] [12:15:02] Поток №1 : Загружено странмц 1, карточек товаров 257
+~~CUSTOM~LOG~~[.][black][652833168] [12:15:03] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_nkw=Head+Bolt&_sop=12
+~~CUSTOM~LOG~~[.][black][941639774] [12:16:04] Поток №1 : Ожидаю загрузку первой страницы результатов поиска
+~~CUSTOM~LOG~~[.][black][458158381] [12:16:04] Поток №1 : Получаю карточки со страницы  https://www.ebay.com/sch/i.html?_nkw=Head+Bolt&_sop=12
+~~CUSTOM~LOG~~[.][black][893050379] [12:17:14] Поток №1 : Следующая страница отсутствует
+~~CUSTOM~LOG~~[.][black][649243997] [12:17:14] Поток №1 : Загружено странмц 1, карточек товаров 165
+~~CUSTOM~LOG~~[.][black][652833168] [12:17:15] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=Head+Bolt&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][941639774] [12:17:38] Поток №1 : Ожидаю загрузку первой страницы результатов поиска
+~~CUSTOM~LOG~~[.][black][458158381] [12:17:39] Поток №1 : Получаю карточки со страницы  https://www.ebay.com/sch/i.html?_sop=12&_nkw=Head+Bolt&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][580779079] [12:19:31] Поток №1 : Ожидаю загрузку страницы результатов поиска  https://www.ebay.com/sch/i.html?_sop=12&_nkw=JDM+LOW+CAMBER+TYPE&_stpos=50005&_fcid=1&_pgn=2
+~~CUSTOM~LOG~~[.][black][458158381] [12:19:43] Поток №1 : Получаю карточки со страницы  https://www.ebay.com/sch/i.html?_sop=12&_nkw=JDM+LOW+CAMBER+TYPE&_stpos=50005&_fcid=1&_pgn=2
+~~CUSTOM~LOG~~[.][black][831534957] [12:21:26] Поток №1 : Просмотрено заданное число страниц
+~~CUSTOM~LOG~~[.][black][649243997] [12:21:26] Поток №1 : Загружено странмц 2, карточек товаров 509
+~~CUSTOM~LOG~~[.][black][652833168] [12:21:26] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=Hunting+Knife&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][941639774] [12:22:22] Поток №1 : Ожидаю загрузку первой страницы результатов поиска
+~~CUSTOM~LOG~~[.][black][458158381] [12:22:22] Поток №1 : Получаю карточки со страницы  https://www.ebay.com/sch/i.html?_sop=12&_nkw=Hunting+Knife&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][893050379] [12:22:49] Поток №1 : Следующая страница отсутствует
+~~CUSTOM~LOG~~[.][black][649243997] [12:22:49] Поток №1 : Загружено странмц 1, карточек товаров 3
+~~CUSTOM~LOG~~[.][black][652833168] [12:22:50] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=Apple+iPad+Pro&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][941639774] [12:23:04] Поток №1 : Ожидаю загрузку первой страницы результатов поиска
+~~CUSTOM~LOG~~[.][black][458158381] [12:23:05] Поток №1 : Получаю карточки со страницы  https://www.ebay.com/sch/i.html?_sop=12&_nkw=Apple+iPad+Pro&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][580779079] [12:24:55] Поток №1 : Ожидаю загрузку страницы результатов поиска  https://www.ebay.com/sch/i.html?_sop=12&_nkw=JDM+LOW+CAMBER+TYPE&_stpos=50005&_fcid=1&_pgn=2
+~~CUSTOM~LOG~~[.][black][458158381] [12:25:05] Поток №1 : Получаю карточки со страницы  https://www.ebay.com/sch/i.html?_sop=12&_nkw=JDM+LOW+CAMBER+TYPE&_stpos=50005&_fcid=1&_pgn=2
+~~CUSTOM~LOG~~[.][black][831534957] [12:26:47] Поток №1 : Просмотрено заданное число страниц
+~~CUSTOM~LOG~~[.][black][649243997] [12:26:47] Поток №1 : Загружено странмц 2, карточек товаров 502
+~~CUSTOM~LOG~~[.][black][652833168] [12:26:48] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=FOSSIL+BROX+MULTIFUNCTION&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][941639774] [12:26:57] Поток №1 : Ожидаю загрузку первой страницы результатов поиска
+~~CUSTOM~LOG~~[.][black][458158381] [12:26:59] Поток №1 : Получаю карточки со страницы  https://www.ebay.com/sch/i.html?_sop=12&_nkw=FOSSIL+BROX+MULTIFUNCTION&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][893050379] [12:28:08] Поток №1 : Следующая страница отсутствует
+~~CUSTOM~LOG~~[.][black][649243997] [12:28:08] Поток №1 : Загружено странмц 1, карточек товаров 128
+~~CUSTOM~LOG~~[.][black][652833168] [12:28:09] Поток №1 : Поиск по ссылке: https://www.ebay.com/sch/i.html?_sop=12&_nkw=Robot+Vacuum+Cleaner&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][941639774] [12:28:19] Поток №1 : Ожидаю загрузку первой страницы результатов поиска
+~~CUSTOM~LOG~~[.][black][458158381] [12:28:21] Поток №1 : Получаю карточки со страницы  https://www.ebay.com/sch/i.html?_sop=12&_nkw=Robot+Vacuum+Cleaner&_sacat=0&_stpos=50005&_fcid=1
+~~CUSTOM~LOG~~[.][black][580779079] [12:30:17] Поток №1 : Ожидаю загрузку страницы результатов поиска  https://www.ebay.com/sch/i.html?_sop=12&_nkw=JDM+LOW+CAMBER+TYPE&_stpos=50005&_fcid=1&_pgn=2
+~~CUSTOM~LOG~~[.][black][458158381] [12:30:35] Поток №1 : Получаю карточки со страницы  https://www.ebay.com/sch/i.html?_sop=12&_nkw=JDM+LOW+CAMBER+TYPE&_stpos=50005&_fcid=1&_pgn=2
+~~CUSTOM~LOG~~[.][black][831534957] [12:32:16] Поток №1 : Просмотрено заданное число страниц
+~~CUSTOM~LOG~~[.][black][649243997] [12:32:17] Поток №1 : Загружено странмц 2, карточек товаров 503
+~~CUSTOM~LOG~~[-][red][97894954] [12:32:17] Поток №1 : Все данные были обработаны для search_links_last
+~~CUSTOM~LOG~~[+][green][12:35:12] Поток №1 : Поток выполнен успешно с сообщением "Ok"
+~~CUSTOM~LOG~~[+][black][12:35:12] Скрипт завершен корректно

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Application name="Calculator" version="1.0">
+  <Meta>
+    <Title>Simple Calculator</Title>
+    <Description>A basic calculator that performs arithmetic on two numbers.</Description>
+  </Meta>
+
+  <Data>
+    <Input  name="num_a"     type="float"  required="true" description="First operand" />
+    <Input  name="num_b"     type="float"  required="true" description="Second operand" />
+    <Input  name="operation" type="string" required="true" description="Arithmetic operation" />
+    <Output name="result"    type="string" description="Calculation result" />
+  </Data>
+
+  <UI>
+    <Window title="Simple Calculator" width="400" height="350">
+      <Section name="Operands">
+        <Label text="Number A:" />
+        <TextInput bind="num_a" placeholder="0" />
+        <Label text="Number B:" />
+        <TextInput bind="num_b" placeholder="0" />
+      </Section>
+      <Section name="Operation">
+        <Select bind="operation" options="+,-,*,/" default="+" />
+        <Button text="Calculate" action="calculate" />
+      </Section>
+      <Section name="Result">
+        <TextOutput bind="result" />
+      </Section>
+    </Window>
+  </UI>
+
+  <Logic>
+    <Function name="calculate">
+      <Pseudocode>
+        SET a TO float(input("num_a"))
+        SET b TO float(input("num_b"))
+        SET op TO input("operation")
+        IF op = "+" THEN
+          SET res TO a + b
+        ELSE IF op = "-" THEN
+          SET res TO a - b
+        ELSE IF op = "*" THEN
+          SET res TO a * b
+        ELSE IF op = "/" THEN
+          IF b = 0 THEN
+            output("result", "Error: division by zero")
+            RETURN
+          END IF
+          SET res TO a / b
+        ELSE
+          output("result", "Unknown operation")
+          RETURN
+        END IF
+        output("result", str(round(res, 6)))
+      </Pseudocode>
+    </Function>
+  </Logic>
+</Application>

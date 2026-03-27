@@ -1,0 +1,29 @@
+Удачно(7)
+Сообщения:
+       4 - Просмотрено заданное число страниц
+       3 - Следующая страница отсутствует
+
+Неудач(10)
+Сообщения:
+       6 - [860063705] Не удалось дождаться элемента  >XPATH> //h1[@class="srp-controls__count-heading"]
+       2 - Закончен с сообщением: Все данные были обработаны для search_links_last
+       1 - [183221608] Таймаут во время выполнения script for[documentRoot]
+       1 - [860063705] Таймаут во время выполнения exist for[documentRoot, xpath  //h1[@class="srp-controls__count-heading"]]
+
+Неудач и восстановлено(11)
+Сообщения:
+       2 - Не удалось загрузить страницу https://www.ebay.com/sch/i.html?_sop=12&_nkw=FOSSIL+BROX+MULTIFUNCTION&_sacat=0&_stpos=50005&_fcid=1 : net::ERR_NAME_NOT_RESOLVED
+       1 - Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_sop=12&_nkw=Head+Bolt&_sacat=0&_stpos=50005&_fcid=1
+       1 - Не удалось загрузить страницу https://www.ebay.com/sch/i.html?_sop=12&_nkw=Robot+Vacuum+Cleaner&_sacat=0&_stpos=50005&_fcid=1 : net::ERR_NETWORK_CHANGED
+       1 - Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_nkw=Head+Bolt&_sop=12
+       1 - Не удалось загрузить страницу https://www.ebay.com/sch/i.html?_sop=12&_nkw=Robot+Vacuum+Cleaner&_sacat=0&_stpos=50005&_fcid=1 : net::ERR_NAME_NOT_RESOLVED
+       1 - Не удалось загрузить страницу https://www.ebay.com/sch/i.html?_sop=12&_nkw=Apple+iPad+Pro&_sacat=0&_stpos=50005&_fcid=1 : net::ERR_NAME_NOT_RESOLVED
+       1 - Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_sop=12&_nkw=Hunting+Knife&_sacat=0&_stpos=50005&_fcid=1
+       1 - Не удалось загрузить страницу https://www.ebay.com/sch/i.html?_sop=12&_nkw=Head+Bolt&_sacat=0&_stpos=50005&_fcid=1 : net::ERR_NAME_NOT_RESOLVED
+       1 - Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_nkw=JDM+LOW+CAMBER+TYPE&_sop=12
+       1 - Таймаут во время выполнения LoadPage https://www.ebay.com/sch/i.html?_sop=12&_nkw=Apple+iPad+Pro&_sacat=0&_stpos=50005&_fcid=1
+
+
+Время работы : 10:18:38
+
+Последнее сообщение : Закончен с сообщением: Все данные были обработаны для search_links_last
